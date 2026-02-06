@@ -53,6 +53,8 @@ fullstack-ecommerce/
 ├── frontend/      # React frontend
 ├── docker-compose.yml
 └── README.md
-Deployment
 
-Ready for deployment on AWS EC2/S3/RDS. CI/CD is configured with GitHub Actions.
+
+### Deployment
+
+CI/CD is configured with GitHub Actions.
